@@ -1,0 +1,102 @@
+/* Hero Section */
+.hero {
+  background: url('img/longlegs.png') center/cover no-repeat;
+  min-height: 100vh;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Menu Card Hover Effect */
+.menu-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.menu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+/* Social Icons */
+.social-icon {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #dc3545; /* bootstrap danger */
+  background-color: #fff;
+  border: 2px solid #dc3545;
+  font-size: 1.25rem; /* icon size */
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+.social-icon:hover {
+  transform: translateY(-2px) scale(1.05);
+  color: #fff;
+  background-color: #dc3545;
+  text-decoration: none;
+}
+
+/* Floating WhatsApp Button */
+.wa-float {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #25D366; /* WhatsApp green */
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+  z-index: 1050; /* above content and navbar */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.wa-float:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(0,0,0,0.3);
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Back To Top Button */
+.back-to-top {
+  position: fixed;
+  right: 18px;
+  bottom: 88px; /* placed above WA button */
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #6c757d; /* secondary */
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  z-index: 1050;
+  border: none;
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+.back-to-top:hover {
+  transform: translateY(-2px);
+}
